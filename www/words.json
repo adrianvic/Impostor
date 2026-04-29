@@ -1,0 +1,1022 @@
+[
+    {
+        "word": "elefante",
+        "hints": ["tromba", "cinzento", "pesado"]
+    },
+    {
+        "word": "oceano",
+        "hints": ["água", "ondas", "profundo"]
+    },
+    {
+        "word": "telescópio",
+        "hints": ["estrelas", "astronomia", "lentes"]
+    },
+    {
+        "word": "livro",
+        "hints": ["páginas", "leitura", "história"]
+    },
+    {
+        "word": "sol",
+        "hints": ["brilho", "quente", "amarelo"]
+    },
+    {
+        "word": "lua",
+        "hints": ["noite", "prata", "redonda"]
+    },
+    {
+        "word": "montanha",
+        "hints": ["altura", "pedra", "topo"]
+    },
+    {
+        "word": "floresta",
+        "hints": ["árvores", "verde", "animais"]
+    },
+    {
+        "word": "pássaro",
+        "hints": ["asas", "voo", "penas"]
+    },
+    {
+        "word": "carro",
+        "hints": ["rodas", "motor", "transporte"]
+    },
+    {
+        "word": "casa",
+        "hints": ["teto", "janelas", "porta"]
+    },
+    {
+        "word": "coração",
+        "hints": ["peito", "vida", "amor"]
+    },
+    {
+        "word": "computador",
+        "hints": ["teclado", "tela", "tecnologia"]
+    },
+    {
+        "word": "música",
+        "hints": ["som", "ritmo", "notas"]
+    },
+    {
+        "word": "espelho",
+        "hints": ["reflexo", "vidro", "imagem"]
+    },
+    {
+        "word": "avião",
+        "hints": ["voar", "asas", "céu"]
+    },
+    {
+        "word": "barco",
+        "hints": ["água", "navegar", "mar"]
+    },
+    {
+        "word": "bicicleta",
+        "hints": ["pedal", "duas rodas", "equilíbrio"]
+    },
+    {
+        "word": "helicóptero",
+        "hints": ["hélice", "voar", "resgate"]
+    },
+    {
+        "word": "trem",
+        "hints": ["trilhos", "vagões", "transporte"]
+    },
+    {
+        "word": "metrô",
+        "hints": ["subterrâneo", "rápido", "cidade"]
+    },
+    {
+        "word": "ponte",
+        "hints": ["ligação", "rio", "travessia"]
+    },
+    {
+        "word": "estrada",
+        "hints": ["asfalto", "carros", "viagem"]
+    },
+    {
+        "word": "mapa",
+        "hints": ["direção", "localização", "caminho"]
+    },
+    {
+        "word": "bússola",
+        "hints": ["norte", "orientação", "agulha"]
+    },
+    {
+        "word": "ilha",
+        "hints": ["mar", "terra", "isolada"]
+    },
+    {
+        "word": "deserto",
+        "hints": ["areia", "calor", "seco"]
+    },
+    {
+        "word": "vulcão",
+        "hints": ["lava", "erupção", "montanha"]
+    },
+    {
+        "word": "cachoeira",
+        "hints": ["queda", "água", "altura"]
+    },
+    {
+        "word": "rio",
+        "hints": ["corrente", "água", "fluxo"]
+    },
+    {
+        "word": "lago",
+        "hints": ["água", "parado", "natureza"]
+    },
+    {
+        "word": "praia",
+        "hints": ["areia", "mar", "sol"]
+    },
+    {
+        "word": "areia",
+        "hints": ["grãos", "praia", "fino"]
+    },
+    {
+        "word": "pedra",
+        "hints": ["dura", "mineral", "chão"]
+    },
+    {
+        "word": "metal",
+        "hints": ["duro", "brilho", "material"]
+    },
+    {
+        "word": "ouro",
+        "hints": ["rico", "amarelo", "metal"]
+    },
+    {
+        "word": "prata",
+        "hints": ["brilho", "cinza", "metal"]
+    },
+    {
+        "word": "diamante",
+        "hints": ["duro", "brilhante", "caro"]
+    },
+    {
+        "word": "vidro",
+        "hints": ["transparente", "quebrar", "janela"]
+    },
+    {
+        "word": "plástico",
+        "hints": ["leve", "flexível", "artificial"]
+    },
+    {
+        "word": "papelão",
+        "hints": ["caixa", "leve", "reciclável"]
+    },
+    {
+        "word": "borracha",
+        "hints": ["flexível", "apagar", "macia"]
+    },
+    {
+        "word": "corda",
+        "hints": ["amarrar", "fibra", "comprida"]
+    },
+    {
+        "word": "rede",
+        "hints": ["descanso", "balançar", "tecido"]
+    },
+    {
+        "word": "escova",
+        "hints": ["cerdas", "limpar", "cabelo"]
+    },
+    {
+        "word": "pente",
+        "hints": ["cabelo", "dentes", "arrumar"]
+    },
+    {
+        "word": "chuveiro",
+        "hints": ["água", "banho", "queda"]
+    },
+    {
+        "word": "banheira",
+        "hints": ["água", "imersão", "banho"]
+    },
+    {
+        "word": "sabão",
+        "hints": ["limpeza", "espuma", "cheiro"]
+    },
+    {
+        "word": "toalha",
+        "hints": ["secar", "tecido", "banho"]
+    },
+    {
+        "word": "escova-de-dentes",
+        "hints": ["dentes", "higiene", "cerdas"]
+    },
+    {
+        "word": "pasta-de-dente",
+        "hints": ["menta", "dentes", "creme"]
+    },
+    {
+        "word": "perfume",
+        "hints": ["cheiro", "fragrância", "líquido"]
+    },
+    {
+        "word": "desodorante",
+        "hints": ["odor", "axila", "proteção"]
+    },
+    {
+        "word": "espuma",
+        "hints": ["bolhas", "leve", "sabão"]
+    },
+    {
+        "word": "astronauta",
+        "hints": ["espaço", "capacete", "missão"]
+    },
+    {
+        "word": "foguete",
+        "hints": ["lançamento", "espaço", "propulsão"]
+    },
+    {
+        "word": "satélite",
+        "hints": ["órbita", "sinal", "espaço"]
+    },
+    {
+        "word": "robô",
+        "hints": ["máquina", "automático", "tecnologia"]
+    },
+    {
+        "word": "drone",
+        "hints": ["voar", "controle", "câmera"]
+    },
+    {
+        "word": "internet",
+        "hints": ["rede", "conexão", "dados"]
+    },
+    {
+        "word": "senha",
+        "hints": ["segurança", "acesso", "secreto"]
+    },
+    {
+        "word": "arquivo",
+        "hints": ["dados", "documento", "armazenar"]
+    },
+    {
+        "word": "pasta",
+        "hints": ["arquivos", "organizar", "computador"]
+    },
+    {
+        "word": "nuvem-digital",
+        "hints": ["armazenamento", "online", "dados"]
+    },
+    {
+        "word": "teclado",
+        "hints": ["digitar", "teclas", "computador"]
+    },
+    {
+        "word": "mouse",
+        "hints": ["cursor", "clique", "computador"]
+    },
+    {
+        "word": "monitor",
+        "hints": ["tela", "imagem", "computador"]
+    },
+    {
+        "word": "impressora",
+        "hints": ["papel", "tinta", "imprimir"]
+    },
+    {
+        "word": "scanner",
+        "hints": ["digitalizar", "imagem", "documento"]
+    },
+    {
+        "word": "controle-remoto",
+        "hints": ["botões", "distância", "televisão"]
+    },
+    {
+        "word": "alto-falante",
+        "hints": ["som", "volume", "áudio"]
+    },
+    {
+        "word": "fone-de-ouvido",
+        "hints": ["ouvido", "som", "música"]
+    },
+    {
+        "word": "microfone",
+        "hints": ["voz", "captar", "som"]
+    },
+    {
+        "word": "bateria",
+        "hints": ["energia", "carga", "elétrico"]
+    },
+    {
+        "word": "carregador",
+        "hints": ["energia", "cabo", "carregar"]
+    },
+    {
+        "word": "tomada",
+        "hints": ["energia", "parede", "plugue"]
+    },
+    {
+        "word": "interruptor",
+        "hints": ["ligar", "luz", "parede"]
+    },
+    {
+        "word": "fio",
+        "hints": ["cabo", "energia", "ligação"]
+    },
+    {
+        "word": "antena",
+        "hints": ["sinal", "rádio", "captação"]
+    },
+    {
+        "word": "servidor",
+        "hints": ["rede", "dados", "computador"]
+    },
+    {
+        "word": "programa",
+        "hints": ["software", "executar", "código"]
+    },
+    {
+        "word": "aplicativo",
+        "hints": ["celular", "função", "software"]
+    },
+    {
+        "word": "jogo",
+        "hints": ["diversão", "regras", "competição"]
+    },
+    {
+        "word": "controle",
+        "hints": ["botões", "jogo", "comando"]
+    },
+    {
+        "word": "personagem",
+        "hints": ["história", "figura", "papel"]
+    },
+    {
+        "word": "fase",
+        "hints": ["nível", "jogo", "progresso"]
+    },
+    {
+        "word": "pontuação",
+        "hints": ["pontos", "resultado", "jogo"]
+    },
+    {
+        "word": "vitória",
+        "hints": ["ganhar", "sucesso", "fim"]
+    },
+    {
+        "word": "derrota",
+        "hints": ["perder", "falha", "fim"]
+    },
+    {
+        "word": "desafio",
+        "hints": ["dificuldade", "teste", "objetivo"]
+    },
+    {
+        "word": "treino",
+        "hints": ["prática", "melhora", "repetição"]
+    },
+    {
+        "word": "corrida",
+        "hints": ["velocidade", "pés", "competição"]
+    },
+    {
+        "word": "salto",
+        "hints": ["pular", "altura", "movimento"]
+    },
+    {
+        "word": "força",
+        "hints": ["energia", "músculo", "poder"]
+    },
+    {
+        "word": "amizade",
+        "hints": ["companheirismo", "confiança", "laço"]
+    },
+    {
+        "word": "felicidade",
+        "hints": ["alegria", "sorriso", "bem-estar"]
+    },
+    {
+        "word": "tristeza",
+        "hints": ["choro", "emoção", "baixo"]
+    },
+    {
+        "word": "raiva",
+        "hints": ["irritação", "forte", "emoção"]
+    },
+    {
+        "word": "medo",
+        "hints": ["susto", "insegurança", "escuro"]
+    },
+    {
+        "word": "coragem",
+        "hints": ["bravura", "enfrentar", "força"]
+    },
+    {
+        "word": "paz",
+        "hints": ["calma", "tranquilo", "silêncio"]
+    },
+    {
+        "word": "guerra",
+        "hints": ["conflito", "luta", "violência"]
+    },
+    {
+        "word": "tempo",
+        "hints": ["relógio", "passar", "duração"]
+    },
+    {
+        "word": "história",
+        "hints": ["passado", "relato", "evento"]
+    },
+    {
+        "word": "futuro",
+        "hints": ["amanhã", "vir", "tempo"]
+    },
+    {
+        "word": "passado",
+        "hints": ["antes", "memória", "tempo"]
+    },
+    {
+        "word": "presente",
+        "hints": ["agora", "momento", "tempo"]
+    },
+    {
+        "word": "ideia",
+        "hints": ["pensamento", "mente", "criação"]
+    },
+    {
+        "word": "sonho",
+        "hints": ["dormir", "imaginação", "desejo"]
+    },
+    {
+        "word": "memória",
+        "hints": ["lembrança", "mente", "passado"]
+    },
+    {
+        "word": "verdade",
+        "hints": ["real", "fato", "correto"]
+    },
+    {
+        "word": "mentira",
+        "hints": ["falso", "enganar", "não real"]
+    },
+    {
+        "word": "justiça",
+        "hints": ["lei", "equilíbrio", "correto"]
+    },
+    {
+        "word": "liberdade",
+        "hints": ["livre", "escolha", "direito"]
+    },
+    {
+        "word": "respeito",
+        "hints": ["consideração", "valor", "outro"]
+    },
+    {
+        "word": "educação",
+        "hints": ["ensino", "aprendizado", "escola"]
+    },
+    {
+        "word": "escola",
+        "hints": ["alunos", "professor", "ensino"]
+    },
+    {
+        "word": "professor",
+        "hints": ["ensinar", "aula", "escola"]
+    },
+    {
+        "word": "aluno",
+        "hints": ["aprender", "escola", "estudar"]
+    },
+    {
+        "word": "prova",
+        "hints": ["teste", "nota", "avaliação"]
+    },
+    {
+        "word": "nota",
+        "hints": ["resultado", "escola", "avaliação"]
+    },
+    {
+        "word": "lição",
+        "hints": ["tarefa", "casa", "estudo"]
+    },
+    {
+        "word": "curso",
+        "hints": ["aulas", "aprendizado", "treinamento"]
+    },
+    {
+        "word": "universidade",
+        "hints": ["ensino", "superior", "campus"]
+    },
+    {
+        "word": "biblioteca",
+        "hints": ["livros", "leitura", "silêncio"]
+    },
+    {
+        "word": "laboratório",
+        "hints": ["experimentos", "ciência", "teste"]
+    },
+    {
+        "word": "experimento",
+        "hints": ["teste", "ciência", "resultado"]
+    },
+    {
+        "word": "teoria",
+        "hints": ["ideia", "explicação", "ciência"]
+    },
+    {
+        "word": "prática",
+        "hints": ["ação", "treino", "real"]
+    },
+    {
+        "word": "energia",
+        "hints": ["força", "movimento", "potência"]
+    },
+    {
+        "word": "luz",
+        "hints": ["brilho", "claridade", "visão"]
+    },
+    {
+        "word": "som",
+        "hints": ["ouvir", "onda", "ruído"]
+    },
+    {
+        "word": "calor",
+        "hints": ["quente", "temperatura", "energia"]
+    },
+    {
+        "word": "frio",
+        "hints": ["gelado", "baixa", "temperatura"]
+    },
+    {
+        "word": "hospital",
+        "hints": ["médicos", "doentes", "tratamento"]
+    },
+    {
+        "word": "médico",
+        "hints": ["saúde", "diagnóstico", "hospital"]
+    },
+    {
+        "word": "enfermeiro",
+        "hints": ["cuidar", "hospital", "paciente"]
+    },
+    {
+        "word": "remédio",
+        "hints": ["cura", "farmácia", "doença"]
+    },
+    {
+        "word": "farmácia",
+        "hints": ["remédios", "compra", "saúde"]
+    },
+    {
+        "word": "vacina",
+        "hints": ["prevenção", "doença", "injeção"]
+    },
+    {
+        "word": "febre",
+        "hints": ["calor", "doença", "temperatura"]
+    },
+    {
+        "word": "dor",
+        "hints": ["sofrimento", "corpo", "incômodo"]
+    },
+    {
+        "word": "corte",
+        "hints": ["ferida", "sangue", "pele"]
+    },
+    {
+        "word": "sangue",
+        "hints": ["vermelho", "corpo", "vida"]
+    },
+    {
+        "word": "pulmão",
+        "hints": ["respiração", "ar", "corpo"]
+    },
+    {
+        "word": "cérebro",
+        "hints": ["mente", "pensar", "controle"]
+    },
+    {
+        "word": "osso",
+        "hints": ["duro", "estrutura", "corpo"]
+    },
+    {
+        "word": "músculo",
+        "hints": ["força", "movimento", "corpo"]
+    },
+    {
+        "word": "pele",
+        "hints": ["cobertura", "corpo", "toque"]
+    },
+    {
+        "word": "olho",
+        "hints": ["visão", "ver", "corpo"]
+    },
+    {
+        "word": "nariz",
+        "hints": ["cheiro", "respirar", "rosto"]
+    },
+    {
+        "word": "boca",
+        "hints": ["comer", "falar", "rosto"]
+    },
+    {
+        "word": "dente",
+        "hints": ["morder", "branco", "boca"]
+    },
+    {
+        "word": "língua",
+        "hints": ["gosto", "falar", "boca"]
+    },
+    {
+        "word": "orelha",
+        "hints": ["ouvir", "som", "cabeça"]
+    },
+    {
+        "word": "mão",
+        "hints": ["dedos", "pegar", "corpo"]
+    },
+    {
+        "word": "pé",
+        "hints": ["andar", "chão", "corpo"]
+    },
+    {
+        "word": "dedo",
+        "hints": ["mão", "pequeno", "toque"]
+    },
+    {
+        "word": "joelho",
+        "hints": ["dobrar", "perna", "articulação"]
+    },
+    {
+        "word": "ombro",
+        "hints": ["braço", "ligação", "corpo"]
+    },
+    {
+        "word": "costas",
+        "hints": ["trás", "coluna", "corpo"]
+    },
+    {
+        "word": "barriga",
+        "hints": ["estômago", "digestão", "corpo"]
+    },
+    {
+        "word": "sono",
+        "hints": ["descanso", "noite", "cansaço"]
+    },
+    {
+        "word": "sonho",
+        "hints": ["imaginação", "noite", "mente"]
+    },
+    {
+        "word": "acordar",
+        "hints": ["manhã", "levantar", "sono"]
+    },
+    {
+        "word": "dormir",
+        "hints": ["cama", "descanso", "noite"]
+    },
+    {
+        "word": "trabalho",
+        "hints": ["emprego", "tarefa", "dinheiro"]
+    },
+    {
+        "word": "escola",
+        "hints": ["alunos", "professor", "estudo"]
+    },
+    {
+        "word": "professor",
+        "hints": ["ensinar", "aula", "escola"]
+    },
+    {
+        "word": "aluno",
+        "hints": ["aprender", "escola", "estudar"]
+    },
+    {
+        "word": "aula",
+        "hints": ["ensino", "tempo", "escola"]
+    },
+    {
+        "word": "lição",
+        "hints": ["tarefa", "aprender", "escola"]
+    },
+    {
+        "word": "prova",
+        "hints": ["teste", "nota", "escola"]
+    },
+    {
+        "word": "nota",
+        "hints": ["resultado", "escola", "avaliação"]
+    },
+    {
+        "word": "amizade",
+        "hints": ["companheirismo", "confiança", "laço"]
+    },
+    {
+        "word": "família",
+        "hints": ["parentes", "casa", "união"]
+    },
+    {
+        "word": "pai",
+        "hints": ["homem", "família", "cuidar"]
+    },
+    {
+        "word": "mãe",
+        "hints": ["mulher", "família", "cuidar"]
+    },
+    {
+        "word": "irmão",
+        "hints": ["família", "mesmos pais", "laço"]
+    },
+    {
+        "word": "irmã",
+        "hints": ["família", "mesmos pais", "laço"]
+    },
+    {
+        "word": "avô",
+        "hints": ["idoso", "família", "avançado"]
+    },
+    {
+        "word": "avó",
+        "hints": ["idosa", "família", "carinho"]
+    },
+    {
+        "word": "tio",
+        "hints": ["parente", "família", "adulto"]
+    },
+    {
+        "word": "tia",
+        "hints": ["parente", "família", "adulta"]
+    },
+    {
+        "word": "primo",
+        "hints": ["parente", "família", "mesma geração"]
+    },
+    {
+        "word": "prima",
+        "hints": ["parente", "família", "mesma geração"]
+    },
+    {
+        "word": "vizinho",
+        "hints": ["perto", "casa", "bairro"]
+    },
+    {
+        "word": "cidade",
+        "hints": ["prédios", "ruas", "população"]
+    },
+    {
+        "word": "bairro",
+        "hints": ["região", "ruas", "cidade"]
+    },
+    {
+        "word": "rua",
+        "hints": ["asfalto", "carros", "endereço"]
+    },
+    {
+        "word": "praça",
+        "hints": ["banco", "árvores", "lazer"]
+    },
+    {
+        "word": "parque",
+        "hints": ["natureza", "lazer", "verde"]
+    },
+    {
+        "word": "mercado",
+        "hints": ["compras", "alimentos", "produtos"]
+    },
+    {
+        "word": "padaria",
+        "hints": ["pão", "forno", "cheiro"]
+    },
+    {
+        "word": "restaurante",
+        "hints": ["comida", "mesa", "serviço"]
+    },
+    {
+        "word": "loja",
+        "hints": ["comprar", "produtos", "venda"]
+    },
+    {
+        "word": "banco",
+        "hints": ["dinheiro", "conta", "finanças"]
+    },
+    {
+        "word": "dinheiro",
+        "hints": ["valor", "compra", "papel"]
+    },
+    {
+        "word": "moeda",
+        "hints": ["metal", "troco", "valor"]
+    },
+    {
+        "word": "cartão",
+        "hints": ["pagamento", "plástico", "banco"]
+    },
+    {
+        "word": "fila",
+        "hints": ["espera", "ordem", "pessoas"]
+    },
+    {
+        "word": "entrada",
+        "hints": ["acesso", "porta", "início"]
+    },
+    {
+        "word": "saída",
+        "hints": ["fim", "porta", "deixar"]
+    },
+    {
+        "word": "chaveiro",
+        "hints": ["chaves", "argola", "organizar"]
+    },
+    {
+        "word": "garrafa",
+        "hints": ["líquido", "tampa", "recipiente"]
+    },
+    {
+        "word": "copo",
+        "hints": ["beber", "líquido", "recipiente"]
+    },
+    {
+        "word": "prato",
+        "hints": ["comida", "mesa", "louça"]
+    },
+    {
+        "word": "talher",
+        "hints": ["comer", "garfo", "faca"]
+    },
+    {
+        "word": "garfo",
+        "hints": ["pontas", "comer", "metal"]
+    },
+    {
+        "word": "faca",
+        "hints": ["cortar", "lâmina", "cozinha"]
+    },
+    {
+        "word": "colher",
+        "hints": ["sopa", "pegar", "metal"]
+    },
+    {
+        "word": "panela",
+        "hints": ["cozinhar", "fogo", "comida"]
+    },
+    {
+        "word": "frigideira",
+        "hints": ["fritar", "óleo", "cozinha"]
+    },
+    {
+        "word": "liquidificador",
+        "hints": ["misturar", "lâminas", "cozinha"]
+    },
+    {
+        "word": "tempo",
+        "hints": ["horas", "relógio", "passar"]
+    },
+    {
+        "word": "dia",
+        "hints": ["claro", "sol", "manhã"]
+    },
+    {
+        "word": "noite",
+        "hints": ["escuro", "lua", "dormir"]
+    },
+    {
+        "word": "manhã",
+        "hints": ["acordar", "cedo", "sol"]
+    },
+    {
+        "word": "tarde",
+        "hints": ["meio", "dia", "luz"]
+    },
+    {
+        "word": "semana",
+        "hints": ["dias", "sete", "tempo"]
+    },
+    {
+        "word": "mês",
+        "hints": ["calendário", "30", "tempo"]
+    },
+    {
+        "word": "ano",
+        "hints": ["365", "tempo", "longo"]
+    },
+    {
+        "word": "ontem",
+        "hints": ["passado", "dia", "antes"]
+    },
+    {
+        "word": "hoje",
+        "hints": ["agora", "dia", "presente"]
+    },
+    {
+        "word": "amanhã",
+        "hints": ["futuro", "dia", "depois"]
+    },
+    {
+        "word": "rápido",
+        "hints": ["veloz", "tempo", "curto"]
+    },
+    {
+        "word": "devagar",
+        "hints": ["lento", "tempo", "calmo"]
+    },
+    {
+        "word": "longe",
+        "hints": ["distância", "remoto", "afastado"]
+    },
+    {
+        "word": "perto",
+        "hints": ["próximo", "distância", "curto"]
+    },
+    {
+        "word": "alto",
+        "hints": ["altura", "grande", "cima"]
+    },
+    {
+        "word": "baixo",
+        "hints": ["altura", "pequeno", "baixo"]
+    },
+    {
+        "word": "grande",
+        "hints": ["tamanho", "maior", "amplo"]
+    },
+    {
+        "word": "pequeno",
+        "hints": ["tamanho", "menor", "curto"]
+    },
+    {
+        "word": "novo",
+        "hints": ["recente", "novo", "usar"]
+    },
+    {
+        "word": "velho",
+        "hints": ["antigo", "tempo", "usado"]
+    },
+    {
+        "word": "sujo",
+        "hints": ["sujeira", "mancha", "impuro"]
+    },
+    {
+        "word": "cheio",
+        "hints": ["completo", "ocupado", "lotado"]
+    },
+    {
+        "word": "vazio",
+        "hints": ["sem nada", "oco", "livre"]
+    },
+    {
+        "word": "forte",
+        "hints": ["força", "resistente", "poder"]
+    },
+    {
+        "word": "fraco",
+        "hints": ["sem força", "leve", "pouco"]
+    },
+    {
+        "word": "quente",
+        "hints": ["calor", "alta temperatura", "verão"]
+    },
+    {
+        "word": "frio",
+        "hints": ["baixa temperatura", "gelo", "inverno"]
+    },
+    {
+        "word": "claro",
+        "hints": ["luz", "visível", "brilho"]
+    },
+    {
+        "word": "escuro",
+        "hints": ["sem luz", "noite", "sombra"]
+    },
+    {
+        "word": "feliz",
+        "hints": ["alegria", "sorriso", "emoção"]
+    },
+    {
+        "word": "triste",
+        "hints": ["choro", "emoção", "baixo"]
+    },
+    {
+        "word": "raiva",
+        "hints": ["ira", "emoção", "nervoso"]
+    },
+    {
+        "word": "medo",
+        "hints": ["susto", "emoção", "perigo"]
+    },
+    {
+        "word": "surpresa",
+        "hints": ["inesperado", "emoção", "choque"]
+    },
+    {
+        "word": "calma",
+        "hints": ["tranquilo", "paz", "sereno"]
+    },
+    {
+        "word": "barulho",
+        "hints": ["som", "alto", "ruído"]
+    },
+    {
+        "word": "silêncio",
+        "hints": ["sem som", "calmo", "quieto"]
+    },
+    {
+        "word": "cheiro",
+        "hints": ["odor", "nariz", "sentir"]
+    },
+    {
+        "word": "impostor",
+        "hints": ["inimigo", "penetra"]
+    }
+]
