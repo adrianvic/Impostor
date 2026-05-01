@@ -37,8 +37,8 @@ body {
     flex-direction: column;
     padding: 2em;
     gap: 1em;
-    height: 100vh;
-    max-height: 100vh;
+    height: 100svh;
+    max-height: 100svh;
     width: 30vw;
     margin: auto;
     overflow: hidden;
